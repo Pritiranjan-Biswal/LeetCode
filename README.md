@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/0069-sqrtx) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 ## DP on Trees
 |  |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -228,4 +230,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
