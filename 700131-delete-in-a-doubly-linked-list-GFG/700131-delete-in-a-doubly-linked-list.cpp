@@ -17,11 +17,18 @@ class Solution {
         Node* curr=head;
         
         if(head==nullptr) {
-            delete head;
+            return nullptr;
             
         }
-        if(k==0) {
-            return nullptr;
+        
+        if(k==1) {
+            Node* temp=head;
+            head=head->next;
+            if(head!=nullptr) {
+                head->prev=nullptr;
+            }
+            delete temp;
+            return head;
         }
         
         while(--k) {
