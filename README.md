@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/0069-sqrtx) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -237,5 +238,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/0002-add-two-numbers) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/0237-delete-node-in-a-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Pritiranjan-Biswal/LeetCode/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
