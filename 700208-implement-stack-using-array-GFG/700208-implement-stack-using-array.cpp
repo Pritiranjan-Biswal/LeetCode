@@ -32,6 +32,7 @@ class myStack {
     }
 
     int peek() {
+        if(isEmpty()) return -1;
         return arr[top];
     }
 };
