@@ -21,11 +21,13 @@ class myStack {
     }
 
     void push(int x) {
+        if(isFull()) return;
         top++;
         arr[top]=x;
     }
 
     void pop() {
+        if(isEmpty()) return;
         top--;
     }
 
