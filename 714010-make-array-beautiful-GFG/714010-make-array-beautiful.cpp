@@ -22,6 +22,7 @@ class Solution {
             arr.push_back(st.top());
             st.pop();
         }
+        reverse(arr.begin(), arr.end());
         return arr;
         
     }
