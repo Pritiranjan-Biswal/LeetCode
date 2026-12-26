@@ -9,7 +9,7 @@ class Solution {
                 st.push(arr[i]);
             }
             else {
-                if(st.top()>0 && arr[i]>0||st.top()<0 && arr[i]<0) {
+                if(st.top()>=0 && arr[i]>=0||st.top()<0 && arr[i]<0) {
                     st.push(arr[i]);
                 }
                 else {
